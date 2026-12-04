@@ -1,0 +1,45 @@
+[logger]
+level = "error"
+
+[server]
+address = "0.0.0.0"
+port = 1111
+headless = true
+enableCORS = true
+corsAllowedOrigins = ["http://localhost:1111", "http://127.0.0.1:1111", "http://172.16.9.77:1111"]
+allowedHosts = ["localhost", "127.0.0.1", "172.16.9.77"]
+enableXsrfProtection = true
+enableWebsocketCompression = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#047857"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f6f5"
+textColor = "#111827"
+font = "Segoe UI"
+headingFont = "Segoe UI"
+baseFontSize = 15
+baseRadius = "8px"
+
+[theme.light]
+primaryColor = "#047857"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f6f5"
+textColor = "#111827"
+linkColor = "#1F3A93"
+
+[theme.dark]
+primaryColor = "#059669"
+backgroundColor = "#0f1720"
+secondaryBackgroundColor = "#1a2730"
+textColor = "#F1F5F9"
+linkColor = "#A9C4FF"
+
+[theme.light.sidebar]
+backgroundColor = "#f3f6f5"
+
+[theme.dark.sidebar]
+backgroundColor = "#131f27"

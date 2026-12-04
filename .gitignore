@@ -1,0 +1,43 @@
+# Dependencies and virtual environments
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets and local credentials (never publish these)
+.streamlit/secrets.toml
+secrets.toml
+.env
+.env.*
+!.env.example
+
+# Runtime data — real student/staff records live here
+*.db*
+*.sqlite
+*.sqlite3
+
+# Logs and local backups
+*.log
+*.bak
+
+# Build and distribution output
+build/
+dist/
+*.spec
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
