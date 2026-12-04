@@ -96,8 +96,8 @@ SMARTS Dashboard/
 ### 1. Get the code
 
 ```powershell
-git clone https://github.com/poovarasanr-wolf/<repository-name>.git
-cd <repository-name>
+git clone https://github.com/poovarasanr-wolf/smarts-lab-dashboard.git
+cd smarts-lab-dashboard
 ```
 
 ### 2. Create and activate a virtual environment
